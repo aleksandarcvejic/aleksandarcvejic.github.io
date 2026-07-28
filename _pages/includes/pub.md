@@ -12,7 +12,7 @@
 <div class='paper-box'><div class='paper-box-image'><div><a href="https://www.youtube.com/watch?v=wbPvoLa3fjc"><img src='images/nearid.png' alt="NearID" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 <a class=PaperTitle href="https://arxiv.org/abs/2604.01973"><b>NearID: Identity Representation Learning via Near-identity Distractors</b></a> \\
-*arXiv, 2026 (Under Review)*  \\
+*European Conference on Computer Vision (ECCV), 2026*  \\
 **<font color="#C00000">Aleksandar Cvejic</font>**, Rameen Abdal, Abdelrahman Eldesokey, Bernard Ghanem, Peter Wonka  \\
 KAUST × Snap Research \\
 [<a href="https://arxiv.org/abs/2604.01973">PDF</a>] [<a href="https://github.com/Gorluxor/NearID">Code</a>] [<a href="https://gorluxor.github.io/NearID/">Project page</a>] [<a href="https://www.youtube.com/watch?v=wbPvoLa3fjc">Video</a>]  
