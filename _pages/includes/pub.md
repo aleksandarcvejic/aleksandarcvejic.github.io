@@ -34,6 +34,17 @@ Abdelrahman Eldesokey, **<font color="#C00000">Aleksandar Cvejic</font>**, Berna
 [<a href="https://arxiv.org/abs/2509.21989">PDF</a>] [<a href="https://github.com/abdo-eldesokey/mind-the-glitch">Code</a>] [<a href="https://abdo-eldesokey.github.io/mind-the-glitch/">Project page</a>]
 </div></div>
 
+<!-- KeyDET: under double-blind review (submitted Nov 2026). Keep "Under Review" only; no venue, no link to the private repo.
+     TODO once public: add a teaser image (images/keydet.jpg) in the empty image div, plus PDF / Code / Project page links. -->
+<div class='paper-box'><div class='paper-box-image'><div></div></div>
+<div class='paper-box-text' markdown="1">
+<a class=PaperTitle><b>KeyDET: Keyframe Box Prompting with MLLM Detection Tokens for Referring Video Object Segmentation</b></a> \\
+*Under Review, 2026*  \\
+**<font color="#C00000">Aleksandar Cvejic</font>**, Rameen Abdal, Niloy J. Mitra, Peter Wonka  \\
+KAUST × Snap Research × UCL \\
+A multimodal LLM prompts the SAM3 detector through learned detection tokens, and learned keyframes start a frozen tracker.  
+</div></div>
+
 <div class='paper-box'><div class='paper-box-image'><div><a href="https://zhyever.github.io/CriterAlign/"><img src='images/criteralign.jpg' alt="CriterAlign" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 <a class=PaperTitle href="https://arxiv.org/abs/2605.19665"><b>CriterAlign: Criterion-Centric Rationale Alignment for Code Preference Judging</b></a> \\

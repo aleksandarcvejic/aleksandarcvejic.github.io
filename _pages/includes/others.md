@@ -2,9 +2,10 @@
 <!-- CVPR 2026 Outstanding Reviewer Award (top 5%) — announced at https://x.com/CVPR/status/2056432742208876945 -->
 <!-- TODO: link official listing once available at https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee -->
 - **Conference reviewer**: CVPR 2024–2026 (Outstanding Reviewer, top 5%), ECCV 2026, NeurIPS 2026, SIGGRAPH 2026, SIGGRAPH Asia 2025–2026. 
+- **Journal reviewer**: ACM Transactions on Graphics (TOG), IEEE Transactions on Image Processing (TIP).
 
 # 💼 Experience  
-- *2026.06 – 2026.07* Visiting Scholar — University College London (UCL), hosted by Prof. Niloy J. Mitra. Multimodal feature understanding and 4D asset creation.
+- *2026.06 – 2026.07* Visiting Scholar — University College London (UCL), hosted by Prof. Niloy J. Mitra. Started KeyDET: multimodal LLMs prompting SAM3 for referring video object segmentation.
 - *2025.12 – 2026.03* Research Collaborator (Remote) — Snap Research, Snap Inc. Identity-aware visual representations: problem discovery, dataset & benchmark pipeline, model training.
 - *2025.09 – 2025.12* Teaching Assistant, CS294Y Neural Network Design and Training — KAUST (Instructor: Prof. Peter Wonka)
 - *2024.09 – 2024.12* Teaching Assistant, CS323 Deep Learning for Visual Computing — KAUST (Instructor: Prof. Peter Wonka)
