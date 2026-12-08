@@ -53,10 +53,11 @@ Zhenyu Li, **<font color="#C00000">Aleksandar Cvejic</font>**, Zehui Chen, Peter
 [<a href="https://arxiv.org/abs/2605.19665">PDF</a>] [<a href="https://github.com/zhyever/CriterAlign">Code</a>] [<a href="https://zhyever.github.io/CriterAlign/">Project page</a>]  
 </div></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><img src='images/architect-ant.jpg' alt="Architect-Ant" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a href="https://olddelorean.github.io/Architect-Ant/"><img src='images/architect-ant.jpg' alt="Architect-Ant" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
-<a class=PaperTitle><b>Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans</b></a> \\
-*Under Review, 2026*  \\
+<a class=PaperTitle href="https://arxiv.org/abs/2606.10953"><b>Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans</b></a> \\
+*arXiv, 2026 (Under Review)*  \\
 Fedor Rodionov, **<font color="#C00000">Aleksandar Cvejic</font>**, Michael Birsak, John Femiani, Peter Wonka  \\
 A vision-language model that furnishes floor plans as an editable coordinate DSL; introduces the AntPlan-270 dataset.  
+[<a href="https://arxiv.org/abs/2606.10953">PDF</a>] [<a href="https://olddelorean.github.io/Architect-Ant/">Project page</a>]  
 </div></div>
