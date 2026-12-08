@@ -35,8 +35,8 @@ Abdelrahman Eldesokey, **<font color="#C00000">Aleksandar Cvejic</font>**, Berna
 </div></div>
 
 <!-- KeyDET: under double-blind review (submitted Nov 2026). Keep "Under Review" only; no venue, no link to the private repo.
-     TODO once public: add a teaser image (images/keydet.jpg) in the empty image div, plus PDF / Code / Project page links. -->
-<div class='paper-box'><div class='paper-box-image'><div></div></div>
+     TODO once public: link the teaser to https://gorluxor.github.io/KeyDET/ and add PDF / Code / Project page links. -->
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/keydet.jpg' alt="KeyDET" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 <a class=PaperTitle><b>KeyDET: Keyframe Box Prompting with MLLM Detection Tokens for Referring Video Object Segmentation</b></a> \\
 *Under Review, 2026*  \\
